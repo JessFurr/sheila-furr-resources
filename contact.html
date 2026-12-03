@@ -46,6 +46,16 @@ layout: base.njk
         <div class="elfsight-app-6fb0da4a-2779-479c-9cc1-2e5b764a0f0c" data-elfsight-app-lazy></div>
         <p class="crisis-note">If you are in crisis or danger, please call <strong>988</strong> (Suicide &amp; Crisis Lifeline) or <strong>911</strong> immediately. This form is not monitored 24/7.</p>
       </div>
+      <script>
+        window.addEventListener('message', function(e) {
+          if (e.data && e.data.type === 'form-submitted') {
+            gtag('event', 'form_submit', { event_category: 'contact', event_label: 'elfsight_contact_form' });
+          }
+        });
+        document.addEventListener('eapps-form-submitted', function() {
+          gtag('event', 'form_submit', { event_category: 'contact', event_label: 'elfsight_contact_form' });
+        });
+      </script>
     </div>
   </div>
 </section>
