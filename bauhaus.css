@@ -75,6 +75,7 @@ img{max-width:100%;display:block;}
 .hero-name{font-family:var(--display);font-weight:400;color:var(--deep);font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.02;letter-spacing:-.015em;text-transform:uppercase;margin:0;}
 .hero-name .pre{display:inline;font-family:var(--display);font-size:1em;letter-spacing:-.015em;color:var(--blue);vertical-align:baseline;margin-right:.16em;}
 .hero-name .phd{display:inline;font-family:var(--display);font-size:1em;color:var(--blue);letter-spacing:-.015em;text-transform:uppercase;vertical-align:baseline;margin-left:.04em;}
+.hero-subname{font-family:var(--sans);font-size:1.08rem;color:var(--ink-soft);margin:10px 0 0;letter-spacing:.04em;}
 .hero-rule{height:6px;background:var(--deep);border:none;margin:30px 0 0;}
 .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:.82fr 1.18fr;gap:50px;align-items:center;margin-top:40px;}
 .hero-photo{position:relative;}
@@ -298,6 +299,7 @@ a.cred:hover::before{background:var(--cream-2);}
 .contact-info .ci a,.contact-info .ci span{color:var(--navy);font-size:1.06rem;text-decoration:none;}
 .contact-info .ci a:hover{color:var(--blue);}
 .form-card{background:var(--cream-2);border:2px solid var(--navy);border-radius:var(--radius);box-shadow:none;padding:34px;}
+.crisis-note{margin:18px 0 0;font-size:.82rem;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:14px;line-height:1.5;}
 .form-card label{display:block;font-size:.76rem;font-weight:400;color:var(--navy);margin:0 0 6px;letter-spacing:.1em;text-transform:uppercase;}
 .form-card input,.form-card textarea{width:100%;border:2px solid var(--navy);border-radius:var(--radius);padding:12px 14px;font-family:var(--sans);font-size:.97rem;color:var(--ink);background:var(--cream);margin-bottom:18px;}
 .form-card input:focus,.form-card textarea:focus{outline:none;border-color:var(--blue);background:#fff;}
