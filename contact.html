@@ -40,60 +40,9 @@ layout: base.njk
         <div class="psypact-note">Dr. Furr has the authority to practice interjurisdictional tele-psychology from the PSYPACT Commission.</div>
       </div>
 
-      <form id="contact-form" class="form-card" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="e1adb8b3-f7ad-4ad8-8bb8-b45cbccfb312">
-        <input type="hidden" name="subject" value="New inquiry from sheilafurrphd.com">
-        <input type="hidden" name="from_name" value="Sheila Furr Website">
-        <input type="hidden" name="redirect" value="false">
-        <label for="name">Name</label>
-        <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-        <label for="phone">Phone</label>
-        <input id="phone" name="phone" type="tel" placeholder="(optional)" autocomplete="tel">
-        <label for="msg">How can Dr. Furr help?</label>
-        <textarea id="msg" name="message" placeholder="Tell us a little about your situation." required></textarea>
-        <button type="submit" class="btn solid green">Send a message</button>
-        <div id="form-result" style="display:none;margin-top:14px;font-size:.9rem;"></div>
-        <p style="font-size:.82rem;color:var(--ink-soft);margin:14px 0 0;">Prefer email? Write directly to <a class="em" href="#" data-u="drfurr" data-d="sheilafurrphd.com">Email (enable JavaScript)</a>.</p>
-      </form>
-
-      <script>
-        (function(){
-          var form = document.getElementById('contact-form');
-          var result = document.getElementById('form-result');
-          form.addEventListener('submit', function(e){
-            e.preventDefault();
-            var btn = form.querySelector('button[type="submit"]');
-            btn.disabled = true;
-            btn.textContent = 'Sending…';
-            fetch(form.action, {
-              method: 'POST',
-              body: new FormData(form),
-              headers: { 'Accept': 'application/json' }
-            })
-            .then(function(r){ return r.json(); })
-            .then(function(data){
-              if (data.success) {
-                result.style.display = 'block';
-                result.style.color = 'var(--green)';
-                result.textContent = 'Thank you — your message was sent. Dr. Furr will be in touch soon.';
-                form.reset();
-                btn.textContent = 'Sent';
-              } else {
-                throw new Error('failed');
-              }
-            })
-            .catch(function(){
-              result.style.display = 'block';
-              result.style.color = '#c0392b';
-              result.textContent = 'Something went wrong. Please try emailing directly.';
-              btn.disabled = false;
-              btn.textContent = 'Send a message';
-            });
-          });
-        })();
-      </script>
+      <!-- Elfsight Contact Form | Sheila Furr Contact Form -->
+      <script src="https://elfsightcdn.com/platform.js" async></script>
+      <div class="elfsight-app-6fb0da4a-2779-479c-9cc1-2e5b764a0f0c" data-elfsight-app-lazy></div>
     </div>
   </div>
 </section>
