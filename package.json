@@ -8,5 +8,11 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^2.0.1"
+  },
+  "dependencies": {
+    "@portabletext/to-html": "^5.0.3"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

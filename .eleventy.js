@@ -1,4 +1,6 @@
 module.exports = function (eleventyConfig) {
+  eleventyConfig.ignores.add("studio/**");
+
   // static assets pass straight through to the build output untouched
   eleventyConfig.addPassthroughCopy("*.css");
   eleventyConfig.addPassthroughCopy("*.js");
@@ -8,7 +10,6 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("*.webp");
   eleventyConfig.addPassthroughCopy("*.svg");
   eleventyConfig.addPassthroughCopy("*.txt");
-  eleventyConfig.addPassthroughCopy("*.xml");
   eleventyConfig.addPassthroughCopy("google*.html");
 
   return {

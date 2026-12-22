@@ -15,12 +15,12 @@
 <title>{{ title | safe }}</title>
 <meta name="description" content="{{ description | safe }}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="canonical" href="{{ site.baseUrl }}{{ permalink }}">
+<link rel="canonical" href="{{ site.baseUrl }}{{ page.url }}">
 <meta property="og:type" content="{{ ogType }}">
 <meta property="og:site_name" content="Dr. Sheila Cohen Furr, Ph.D.">
 <meta property="og:title" content="{{ title | safe }}">
 <meta property="og:description" content="{{ description | safe }}">
-<meta property="og:url" content="{{ site.baseUrl }}{{ permalink }}">
+<meta property="og:url" content="{{ site.baseUrl }}{{ page.url }}">
 <meta property="og:image" content="{{ site.ogImage }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ title | safe }}">
@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Serif+Display&family=Josefin+Sans:ital,wght@0,400;0,600;1,400;1,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/bauhaus.css?v=141">
+<link rel="stylesheet" href="/bauhaus.css?v=142">
 {% if schema %}<script type="application/ld+json">
 {{ schema | safe }}
 </script>

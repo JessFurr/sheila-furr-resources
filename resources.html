@@ -173,10 +173,9 @@ schema: |
       
     </div>
     <div class="grid two">
-      <div class="card article-card"><p class="tag">Parenting</p><h3>Parenting Schedules &mdash; &ldquo;It&rsquo;s all about the kids!&rdquo;</h3><a class="read" href="/blog/parenting-schedules/">Read article</a></div>
-      <div class="card article-card"><p class="tag">Decision Making</p><h3>Consultation in Decision Making</h3><a class="read" href="/blog/consultation/">Read article</a></div>
-      <div class="card article-card"><p class="tag">Life Planning</p><h3>Life Planning &mdash; Financial, Legal, and Emotional &mdash; at the Beginning of a New Relationship, Using the Collaborative Process</h3><a class="read" href="/blog/life-planning/">Read article</a></div>
-      <div class="card article-card"><p class="tag">Collaborative Practice</p><h3>The Importance of a Unified Statement of Interests and Goals in Collaborative Practice</h3><a class="read" href="/blog/mission-statement/">Read article</a></div>
+      {%- for post in posts.slice(0, 4) %}
+      <div class="card article-card"><p class="tag">{{ post.category }}</p><h3>{{ post.title }}</h3><a class="read" href="/blog/{{ post.slug }}/">Read article</a></div>
+      {%- endfor %}
     </div>
   </div>
 </section>

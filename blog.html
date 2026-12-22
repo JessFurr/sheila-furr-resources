@@ -29,45 +29,17 @@ layout: base.njk
   <div class="wrap">
     <div class="bloglist">
 
+      {%- for post in posts %}
       <article class="bl-item">
-        <div>
-          <p class="tag">Parenting</p>
-          <h2 class="bl-title"><a href="/blog/parenting-schedules/">Parenting Schedules &mdash; &ldquo;It&rsquo;s all about the kids!&rdquo;</a></h2>
-          <p class="bl-x">Florida now presumes 50/50 timeshare. What equal time really means for parents and children &mdash; the benefits, and the schedules that make it work.</p>
-          <a class="bl-more" href="/blog/parenting-schedules/">Read more</a>
+        <div class="bl-thumb">{% if post.image %}<img src="{{ post.image }}" alt="" loading="lazy">{% endif %}</div>
+        <div class="bl-body">
+          <p class="tag">{{ post.category }}</p>
+          <h2 class="bl-title"><a href="/blog/{{ post.slug }}/">{{ post.cardTitle or post.title }}</a></h2>
+          <p class="bl-x">{{ post.summary }}</p>
+          <span class="bl-more" aria-hidden="true">Read more<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
         </div>
-        <a class="bl-thumb" href="/blog/parenting-schedules/" aria-hidden="true" tabindex="-1"><img src="/icon-schedules.webp" alt="" loading="lazy"></a>
       </article>
-
-      <article class="bl-item">
-        <div>
-          <p class="tag">Decision Making</p>
-          <h2 class="bl-title"><a href="/blog/consultation/">Consultation in Decision Making</a></h2>
-          <p class="bl-x">For people in relationship distress who are weighing options: a psychological perspective for making informed decisions, before anything adversarial.</p>
-          <a class="bl-more" href="/blog/consultation/">Read more</a>
-        </div>
-        <a class="bl-thumb" href="/blog/consultation/" aria-hidden="true" tabindex="-1"><img src="/icon-consult.webp" alt="" loading="lazy"></a>
-      </article>
-
-      <article class="bl-item">
-        <div>
-          <p class="tag">Life Planning</p>
-          <h2 class="bl-title"><a href="/blog/life-planning/">Life Planning &mdash; Financial, Legal, and Emotional &mdash; at the Beginning of a New Relationship</a></h2>
-          <p class="bl-x">The word pre-nuptial makes people cringe. A collaborative life-planning team can start a new relationship on the right footing instead.</p>
-          <a class="bl-more" href="/blog/life-planning/">Read more</a>
-        </div>
-        <a class="bl-thumb" href="/blog/life-planning/" aria-hidden="true" tabindex="-1"><img src="/icon-lifeplan.webp" alt="" loading="lazy"></a>
-      </article>
-
-      <article class="bl-item">
-        <div>
-          <p class="tag">Collaborative Practice</p>
-          <h2 class="bl-title"><a href="/blog/mission-statement/">The Importance of a Unified Statement of Interests and Goals in Collaborative Practice</a></h2>
-          <p class="bl-x">A divorce mission statement helps couples organize their shared interests into a framework that guides the whole collaborative process.</p>
-          <a class="bl-more" href="/blog/mission-statement/">Read more</a>
-        </div>
-        <a class="bl-thumb" href="/blog/mission-statement/" aria-hidden="true" tabindex="-1"><img src="/icon-puzzle.webp" alt="" loading="lazy"></a>
-      </article>
+      {%- endfor %}
 
     </div>
   </div>
