@@ -1218,6 +1218,13 @@ html,body{overflow-x:hidden;}
   .page-hero::before{display:none;}
 }
 
+/* blog hero: later, unconditional column rules kept it side by side on phones,
+   squeezing the drawing to a few pixels — stack it, drawing first */
+@media(max-width:760px){
+  .blog-hero .inner{grid-template-columns:minmax(0,1fr);gap:26px;}
+  .blog-room-frame{width:260px;max-width:100%;}
+}
+
 /* Home page FAQ: answers always visible, 2x2 cards */
 .faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
 .faq-card{background:var(--cream-2);border:2px solid var(--navy);border-top-width:9px;border-top-color:var(--blue);border-radius:var(--radius);padding:28px 30px;}
