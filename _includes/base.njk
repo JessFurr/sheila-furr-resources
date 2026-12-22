@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Serif+Display&family=Josefin+Sans:ital,wght@0,400;0,600;1,400;1,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/bauhaus.css?v=142">
+<link rel="stylesheet" href="/bauhaus.css?v=143">
 {% if schema %}<script type="application/ld+json">
 {{ schema | safe }}
 </script>
@@ -43,7 +43,8 @@
       <a href="/about/"{% if nav == 'about' %} class="active"{% endif %}>About</a>
       <a href="/services/"{% if nav == 'services' %} class="active"{% endif %}>Services</a>
       <a href="/peaceful-uncoupling/"{% if nav == 'stay' %} class="active"{% endif %}>Stay or Separate?</a>
-      <span class="nav-item"><a href="/resources/"{% if nav == 'resources' %} class="active"{% endif %}>Resources</a><span class="drop"><a href="/resources/#understand">Understanding Collaborative Divorce</a><a href="/resources/#faq">FAQ</a><a href="/resources/#videos">Videos</a><a href="/blog/">The Counselogue (Blog)</a><a href="/resources/#books">Books</a></span></span>
+      <span class="nav-item"><a href="/resources/"{% if nav == 'resources' %} class="active"{% endif %}>Resources</a><span class="drop"><a href="/resources/#understand">Understanding Collaborative Divorce</a><a href="/resources/#faq">FAQ</a><a href="/resources/#videos">Videos</a><a href="/resources/#books">Books</a></span></span>
+      <a href="/blog/"{% if nav == 'blog' %} class="active"{% endif %}>Blog</a>
     </nav>
     <a class="btn{% if nav == 'contact' %} active{% endif %}" href="/contact/">Contact</a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav" type="button"><span></span><span></span><span></span></button>
@@ -54,7 +55,7 @@
     <a href="/services/"{% if nav == 'services' %} class="active"{% endif %}>Services</a>
     <a href="/peaceful-uncoupling/"{% if nav == 'stay' %} class="active"{% endif %}>Stay or Separate?</a>
     <a href="/resources/"{% if nav == 'resources' %} class="active"{% endif %}>Resources</a>
-    <a href="/blog/">The Counselogue (Blog)</a>
+    <a href="/blog/"{% if nav == 'blog' %} class="active"{% endif %}>The Counselogue (Blog)</a>
     <a href="/contact/"{% if nav == 'contact' %} class="active"{% endif %}>Contact</a>
   </nav>
 </div>
@@ -75,7 +76,7 @@
         <li><a href="/services/"{% if nav == 'services' %} class="active"{% endif %}>Services</a></li>
         <li><a href="/peaceful-uncoupling/"{% if nav == 'stay' %} class="active"{% endif %}>Stay or Separate?</a></li>
         <li><a href="/resources/"{% if nav == 'resources' %} class="active"{% endif %}>Resources</a></li>
-        <li><a href="/blog/">The Counselogue</a></li>
+        <li><a href="/blog/"{% if nav == 'blog' %} class="active"{% endif %}>The Counselogue</a></li>
         <li><a href="/contact/"{% if nav == 'contact' %} class="active"{% endif %}>Contact</a></li>
       </ul>
     </div>
